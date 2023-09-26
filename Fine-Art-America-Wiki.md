@@ -7,7 +7,7 @@
 ## Sections
 ### Celebrities
 
-### [Music & Musicians]()    
+### [Music & Musicians](https://github.com/cbpoole/pixels-pixels/wiki/Music)    
 #### [Music Videos]()
 
 ---    
