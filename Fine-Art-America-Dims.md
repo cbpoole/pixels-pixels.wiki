@@ -11,7 +11,9 @@ Dimensions for fine art america and more.
 
 | **Product** | **Dimensions** |
 |-------------|----------------|
-| **Tees**    | 3543:4783      |
+| **Tees & Tanks**    | 3543:4783    |    
+| **Ladies & Kids**  | 2811:3780     |    
+| **Onesies** | 1949:2362            |      
 
 ---
 
@@ -22,7 +24,8 @@ Dimensions for fine art america and more.
 |--------------------|----------------|
 | **Shower Curtain** | 7104:7392      |
 | **Beach Towels**     | 3400:6800    |
-| **Round Beach Towels**| 4464:4464   |
+| **Round Beach Towels** | 4464:4464   |   
+| **Yoga Mats** | 1800:5256           |     
 
 ### **Bedding**
 
@@ -49,7 +52,8 @@ Dimensions for fine art america and more.
 |--------------------|----------------|
 | **Greeting Card**  | 1400:1000      |
 | **Spiral Notebook**| 1756:2481      |
-| **Stickers**       | 830:830        |
+| **Stickers**       | 830:830        |     
+| **Spiral Notebooks** | 1756:2481    |    
 
 ---
 
