@@ -1,5 +1,7 @@
 Dimensions for fine art america and more.
 
+[Sponsor Pages](https://fineartamerica.com/announcements/search-engine-sponsorship.html?announcement=true)
+
 > NOTE: File size must not exceed 25MB in JPEG format. 
 
 ## **Fine Art America Dimensions**
